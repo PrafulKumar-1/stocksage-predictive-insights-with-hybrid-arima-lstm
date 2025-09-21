@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib.pyplot
+statsmodels.tsa.arima.model
+sklearn.preprocessing
+sklearn.model_selection
+tensorflow.keras.models
+tensorflow.keras.layers
